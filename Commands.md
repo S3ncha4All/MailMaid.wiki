@@ -38,6 +38,7 @@ Contains all verbs for handling environment:
 
 ## collection
 Contains all verbs for handling collections:
+* list - List all available collections
 * create - Creates a new empty collection in the current workspace
 * import - Creates a new collection analog to a given API-Spec
 * delete - Deletes a complete collection
